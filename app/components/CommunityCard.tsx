@@ -25,7 +25,7 @@ export default function CommunityCard({
           height={300}
           className="h-56 w-full object-cover grayscale"
         />
-        <div className="pointer-events-none absolute inset-0 bg-cyan-500/30 mix-blend-screen" />
+        <div className="pointer-events-none absolute inset-0 bg-blue-500/50 mix-blend-screen" />
       </div>
 
       <p className="mt-4 text-center text-sm leading-relaxed text-zinc-400">

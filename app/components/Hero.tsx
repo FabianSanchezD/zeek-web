@@ -9,6 +9,19 @@ export default function Hero() {
         <div className="absolute bottom-0 right-0 h-[500px] w-[500px] translate-x-1/4 translate-y-1/4 rounded-full bg-emerald-900/10 blur-[100px]" />
       </div>
 
+      {/* Glow logo - positioned behind text on mobile, beside on desktop */}
+      <div className="pointer-events-none absolute right-0 top-1/2 z-0 -translate-y-1/2 opacity-30 md:opacity-100">
+        <div className="relative h-[400px] w-[400px] md:h-[500px] md:w-[500px] lg:h-[600px] lg:w-[600px]">
+          <Image
+            src="/zeek glow.png"
+            alt="Zeek glowing logo"
+            fill
+            className="object-contain"
+            priority
+          />
+        </div>
+      </div>
+
       {/* Content */}
       <div className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between px-8 md:px-12 lg:px-16">
         {/* Left column - Text */}
@@ -33,19 +46,6 @@ export default function Hero() {
           >
             &Uacute;nete
           </a>
-        </div>
-
-        {/* Right column - Glowing logo */}
-        <div className="hidden md:block">
-          <div className="relative h-[500px] w-[500px] lg:h-[600px] lg:w-[600px]">
-            <Image
-              src="/zeek glow.png"
-              alt="Zeek glowing logo"
-              fill
-              className="object-contain"
-              priority
-            />
-          </div>
         </div>
       </div>
     </section>
